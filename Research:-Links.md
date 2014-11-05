@@ -20,7 +20,7 @@ Platforms:
   * [Idea Scale](http://ideascale.com/)
   * [User Echo](http://www.userecho.com/)
 
-*NOTE: The problem with these is that, while they are about discovering ideas, they don't facilitate group creation and collaboration. An open source one could be modified, but the commercial ones are black boxes.*
+*NOTE: The problem with these is that, while they are about discovering ideas, they don't support the entire project cycle from inception through development, release and scaling. An open source one could be modified, but the commercial ones are black boxes.*
 
 About open collaboration:
 
