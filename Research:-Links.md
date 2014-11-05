@@ -6,6 +6,7 @@ Idea generation models:
   * [Code 52 Ideas Pipeline](http://code52.uservoice.com/forums/143105-code-52)
   * [OpenHatch](http://openhatch.org)
   * [Explore GitHub](https://github.com/trending)
+  * [Open Sourcity](http://www.opensourcity.com/)
 * Somewhat Commercial
   * [Kickstarter Open-Source](https://www.kickstarter.com/discover/tags/open-source)
   * [Quirky](https://www.quirky.com)
