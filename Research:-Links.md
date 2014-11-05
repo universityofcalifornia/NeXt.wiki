@@ -9,8 +9,18 @@ Idea generation models:
 * Somewhat Commercial
   * [Kickstarter Open-Source](https://www.kickstarter.com/discover/tags/open-source)
   * [Quirky](https://www.quirky.com)
-* Commercial Platforms
+
+Platforms:
+
+* Open Source
+  * [Loomio](https://www.loomio.org)
+  * [BBYIDX](https://github.com/ecumen/ideabox)
+  * [OpenidealL](https://www.drupal.org/project/idea)
+* Commercial
   * [Idea Scale](http://ideascale.com/)
+  * [User Echo](http://www.userecho.com/)
+
+*NOTE: The problem with these is that, while they are about discovering ideas, they don't facilitate group creation and collaboration. An open source one could be modified, but the commercial ones are black boxes.*
 
 About open collaboration:
 
