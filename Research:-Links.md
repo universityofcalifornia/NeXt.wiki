@@ -1,4 +1,4 @@
-## Idea Generation Models
+## Tech Idea Generation Sites
 
 #### Open Source
 
