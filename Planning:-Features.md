@@ -39,6 +39,12 @@
 Look at the existing [Tech Idea Generation Sites](https://github.com/universityofcalifornia/NeXt/wiki/Research%3A-Links#tech-idea-generation-sites) and post things you like about them.
 
 * Lots of positivity about the filtering that [Assembly](https://assembly.com/discover) provides
+* I like the idea of the "bounties" - but lets call them "QUEST"  and use language like 
+    - "I ACCEPT THIS QUEST"  
+    -  Which goes with the "Gamification" TONE we want to "Socialize"
+    -  Also, how about thinking of "LEVELS" when people do X number of "Quests" they get prizes
+* I like the categories of "Bounties" on Assembly:  FRONTEND, BACKEND, DESIGN, MARKETING, WRITING, MOBILE.... However, I think we might change them to:  USER STORYS, USER INTERFACE, DATA & ARCHITECTURE, DESIGN, MARKETING, WRITING, TEST DRIVE
+
 
 ## Principles
 
