@@ -1,0 +1,46 @@
+## Proposed Components
+
+* People
+  * Bio
+  * Skills
+  * Contact information
+  * Projects created or involved with
+  * Announcements / events a person has made
+  * Ideas created / voted upon
+  * Projects involved with
+* Ideas
+  * Title, description, attachments
+  * Value proposition
+  * Voting
+  * Comments
+  * Status (proposed, seeking support, started, etc. - with project link once started)
+  * Type (open source or UC only)
+  * Search
+  * Related / merged ideas
+* Projects
+  * Details about the project
+  * Links off / integrations with project tools like GitHub
+  * References back to ideas (if any were the catalyst for the project)
+* Social Space
+  * Announcements
+  * Events calendar
+  * Chat rooms / forums (or what?)
+  * Private messages
+  * Badges or other ways of designating collaboration accomplishments
+  * Place for sharing resources, links, docs, articles, etc.
+
+## Principles
+
+##### Log in as easily as possible
+
+Allow login via Shibboleth or any common OAuth provider
+
+Automatically create accounts with as much info as possible from the provider in question
+
+##### Don't re-invent where not required
+
+Project workspaces shouldn't try to be another GitHub - rather they should link to it, Bitbucket and/or anywhere else that project resources reside. In a way, it should be more like what [RubyGems](http://rubygems.org/gems/web_blocks) or [Chef Supermarket](https://supermarket.getchef.com/cookbooks/mysql) does.
+
+There are tons of communication platforms already out there. We need to decide if we want forums, chat rooms and/or other things like that, but ultimately we should probably just bridge them with our app via SSO (and other integration points as needed) rather than programming any of these ourselves.
+
+Our "secret sauce" (albeit open source and thus not really secret) will be the workflow around ideas. That's the bit that we'll almost certainly be inventing from the ground up.
