@@ -34,6 +34,12 @@
   * Badges or other ways of designating collaboration accomplishments
   * Place for sharing resources, links, docs, articles, etc.
 
+## Things You Like
+
+Look at the existing [Tech Idea Generation Sites](https://github.com/universityofcalifornia/NeXt/wiki/Research%3A-Links#tech-idea-generation-sites) and post things you like about them.
+
+* Lots of positivity about the filtering that [Assembly](https://assembly.com/discover) provides
+
 ## Principles
 
 ##### Log in as easily as possible
