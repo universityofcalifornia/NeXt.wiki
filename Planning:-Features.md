@@ -11,7 +11,8 @@
 * Ideas
   * Title, description, attachments
   * Value proposition
-  * Voting
+  * Voting - or Likes
+  * Dependencies
   * Comments
   * Status (proposed, seeking support, started, etc. - with project link once started)
   * Type (open source or UC only)
