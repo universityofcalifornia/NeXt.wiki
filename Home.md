@@ -1,3 +1,3 @@
 * [[Planning: Features]]
 * [[Research: Links]]
-* [[Team]]
+* [[About]]
