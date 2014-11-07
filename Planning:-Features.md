@@ -10,6 +10,8 @@
   * Ideas created / voted upon
   * Projects involved with
 * Ideas
+  * Founder of Idea should be recognized
+  * Promote # of Contributors and Participants on the "Cards"
   * Title, description, attachments
   * Value proposition
   * Voting - or Likes
@@ -17,7 +19,7 @@
   * Comments
   * Status (proposed, seeking support, started, etc. - with project link once started)
   * Type (open source or UC only)
-  * Search
+  * Search and filters
   * Related / merged ideas
 * Projects/ Mission
   * Define the Mission into a series of "Quests"
