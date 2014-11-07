@@ -32,9 +32,12 @@
   * Dates associated and or timeline for a project
   * Links off / integrations with project tools like GitHub
   * References back to ideas (if any were the catalyst for the project)
-* Social Space
+* Socialization Space
   * Announcements
-  * Events calendar
+  * Time line of community - to show momentum and help keep excitement
+  * Feature upcoming activities - Meetings, webinars, Hangouts, Demos etc
+  * Events calendar - Developer Days highlighted
+  * Badge Awards get promoted on site
   * Chat rooms / forums (or what?)
   * Private messages
   * Badges or other ways of designating collaboration accomplishments
