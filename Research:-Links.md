@@ -36,6 +36,9 @@
 * [Building a Change Platform, Not a Change Program](http://www.mckinsey.com//insights/organization/build_a_change_platform_not_a_change_program)
 * [What Five Words Describe The Ideal IT Culture?](http://www.enterprisecioforum.com/en/blogs/jdodge/what-five-words-describe-ideal-it-cultur)
 * [Open Advice - FOSS: What We Wish We Had Known When We Started](http://open-advice.org/Open-Advice.pdf)
+* [Analogous Inspiration](https://www.youtube.com/watch?v=jJT6YMZbHDk)
+* [Accelerate Change](https://hbr.org/2012/11/accelerate/ar/1)
+* [Workshops @ Stanford](http://innovationatwork.stanford.edu)
 
 #### Books
 
