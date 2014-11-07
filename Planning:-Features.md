@@ -19,9 +19,9 @@
   * Type (open source or UC only)
   * Search
   * Related / merged ideas
-* Projects
-  * Details about the project
-  * "Likes" for the project
+* Projects/ Journeys / Goals
+  * Details about the project - carving it up into "Quests"
+  * Allowing for crowdsourced "Likes" for the project
   * Define "QUESTS" and then participants "ACCEPT QUESTS" instead of "BOUNTIES"
   * Accepting a "Quest" is Commitment to a deliverable or hours over the next X months
   * Dates associated and or timeline for a project
