@@ -19,6 +19,9 @@
   * Related / merged ideas
 * Projects
   * Details about the project
+  * "Likes" for the project
+  * Commitment of hours over the next X months
+  * Dates associated and or timeline for a project
   * Links off / integrations with project tools like GitHub
   * References back to ideas (if any were the catalyst for the project)
 * Social Space
