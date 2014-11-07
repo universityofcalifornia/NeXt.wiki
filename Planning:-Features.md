@@ -19,7 +19,10 @@
   * Type (open source or UC only)
   * Search
   * Related / merged ideas
-* Projects/ Journeys / Goals
+* Projects/ Mission
+  * Define the Mission into a series of "Quests"
+  * Then the "Quests" are "Staffed" with X Contributed hours
+  * X days to Mission "Launch"
   * Details about the project - carving it up into "Quests"
   * Allowing for crowdsourced "Likes" for the project
   * Define "QUESTS" and then participants "ACCEPT QUESTS" instead of "BOUNTIES"
