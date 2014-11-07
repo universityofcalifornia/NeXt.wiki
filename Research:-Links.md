@@ -29,6 +29,16 @@
 
 *NOTE: The problem with these is that, while they are about discovering ideas, they don't support the entire project cycle from inception through development, release and scaling. An open source one could be modified, but the commercial ones are black boxes.*
 
-## Reading Material
+## Inspirational Material
 
-* http://open-advice.org/Open-Advice.pdf
+#### Online
+
+* [Building a Change Platform, Not a Change Program](http://www.mckinsey.com//insights/organization/build_a_change_platform_not_a_change_program)
+* [What Five Words Describe The Ideal IT Culture?](http://www.enterprisecioforum.com/en/blogs/jdodge/what-five-words-describe-ideal-it-cultur)
+* [Open Advice - FOSS: What We Wish We Had Known When We Started](http://open-advice.org/Open-Advice.pdf)
+
+#### Books
+
+* [Scaling Up Excellence](http://www.amazon.com/Scaling-Up-Excellence-Getting-Settling/dp/0385347022)
+* [Running Lean](http://www.amazon.com/gp/product/1449305172)
+* [Team Geek](http://www.amazon.com/gp/product/1449302440)
