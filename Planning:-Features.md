@@ -4,6 +4,7 @@
   * Bio
   * Skills
   * Contact information
+  * Campus
   * Projects created or involved with
   * Announcements / events a person has made
   * Ideas created / voted upon
