@@ -59,7 +59,7 @@ Look at the existing [Tech Idea Generation Sites](https://github.com/universityo
 
 ##### Log in as easily as possible
 
-Allow login via Shibboleth or any common OAuth provider. In fact, to minimize integration points, bridge Shibboleth over OAuth, such as [ebollens/shib-oauth2-bridge](https://github.com/ebollens/shib-oauth2-bridge).
+Allow login via Shibboleth or any common OAuth provider. In fact, to minimize integration points, bridge Shibboleth over OAuth, such as what [ebollens/shib-oauth2-bridge](https://github.com/ebollens/shib-oauth2-bridge) will accomplish once stub is replaced by Shib attributes.
 
 Automatically create accounts with as much info as possible from the provider in question
 
