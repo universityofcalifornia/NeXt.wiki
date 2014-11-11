@@ -23,7 +23,7 @@
   * Related / merged ideas
 * Projects/ Mission
   * Define the Mission into a series of "Quests"
-  * Then the "Quests" are "Staffed" with X Contributed hours
+  * Then the "Quests" are "Staffed" with X Contributed hours from "Heroes"
   * X days to Mission "Launch"
   * Details about the project - carving it up into "Quests"
   * Allowing for crowdsourced "Likes" for the project
@@ -42,6 +42,15 @@
   * Private messages
   * Badges or other ways of designating collaboration accomplishments
   * Place for sharing resources, links, docs, articles, etc.
+
+## Themes
+
+Two proposed theme motifs in the above:
+
+1. A mythological / fantasy sort of theme with "quests" and "heroes". Under this vein, we could use terminology like "realms" to describe the categories of projects/ideas, a "journey" to describe a collaborative project as a whole, and the badges could be translated into fantasy accolades, honors, knighthood, etc.
+2. A military / science fiction sort of theme with "missions" and "launch". Under this vein, we could use terminology like "sectors" to describe the categories of projects/ideas, an "expedition" to describe the collaborative project as a whole, and the badges could be translated into ribbons, medals, decorations, etc.
+
+Architecture will not regard the theme, but rather the theme will be considered part of the "style" of the site. This allows us to potentially change it down the road.
 
 ## Things You Like
 
