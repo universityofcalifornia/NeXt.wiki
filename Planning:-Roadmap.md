@@ -2,7 +2,7 @@ This document is intended to lay out a roadmap of development milestones. If you
 
 ## 1.0
 
-### Beta (by February ITLC Meeting)
+#### Components
 
 * People
   * Login with Shibboleth or GitHub or LinkedIn via OAuth2
@@ -47,3 +47,7 @@ This document is intended to lay out a roadmap of development milestones. If you
   * Order ideas by :star: or :+1: 
 * Projects
 * Events
+
+#### Timeline
+
+* Beta by Feburary ITLC Meeting
