@@ -1,3 +1,5 @@
+This document is intended to lay out some general principles around development. If you're looking for a development plan, please see [[Planning: Roadmap]].
+
 ## Workflow
 
 Primarily, development should follow the **[GitHub Flow model](https://guides.github.com/introduction/flow)**. This model is based on two GitHub-facilitated actions: [forking a repository](https://help.github.com/articles/fork-a-repo) and [using pull requests](https://help.github.com/articles/using-pull-requests/).
