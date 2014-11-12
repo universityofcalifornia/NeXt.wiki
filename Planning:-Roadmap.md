@@ -1,5 +1,7 @@
 # 1.0
 
+## Beta (by February ITLC Meeting)
+
 * People
   * Login with Shibboleth or GitHub or LinkedIn via OAuth2
     * Bridging Shibboleth to OAuth 2 via [ebollens/shib-oauth2-bridge](https://github.com/ebollens/shib-oauth2-bridge)
