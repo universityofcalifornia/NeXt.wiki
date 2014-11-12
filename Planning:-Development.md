@@ -1,6 +1,13 @@
-## Development Workflow
+## Workflow
 
 Primarily, development should follow the **[GitHub Flow model](https://guides.github.com/introduction/flow)**. This model is based on two GitHub-facilitated actions: [forking a repository](https://help.github.com/articles/fork-a-repo) and [using pull requests](https://help.github.com/articles/using-pull-requests/).
+
+## Versioning
+
+Leverage Semantic Versioning 2.0 relatively closely:
+http://semver.org
+
+Only real variation from the spec is that the PATCH number, under our workflow, may include new features as long as they are part of larger overarching features already in the application (so like a few new fields for a profile, but not the introduction of an events calendar).
 
 ## Quality Assurance
 
