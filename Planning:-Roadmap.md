@@ -1,3 +1,5 @@
+This document is intended to lay out a roadmap of development milestones. If you're looking for general development principles, please see [[Planning: Development]], and if you're looking for a storming document of possible features and ideas to incorporate into this roadmap, please see [[Planning: Features]].
+
 # 1.0
 
 ## Beta (by February ITLC Meeting)
