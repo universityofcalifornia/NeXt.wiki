@@ -78,6 +78,18 @@ This document is intended to lay out a roadmap of development milestones. If you
 
 *Scope of work to defined at such time as the others are completed ahead of schedule, and time still exists before the due date of the beta. Otherwise, this will be pushed back to a second release.*
 
+#### Infrastructure
+
+* Chef manifests for automated deployment
+* Production environment on AWS at launch:
+  * 1 Ruby web server
+  * 1 MySQL DB server
+  * 1 Elasticsearch node
+* Additional test environment running all services on one node
+* Shipping code:
+  * Continuous deployment to test server for fast feedback cycle
+  * Tags for production server set through Chef manifest
+
 #### Timeline
 
 * Beta by Feburary ITLC Meeting
