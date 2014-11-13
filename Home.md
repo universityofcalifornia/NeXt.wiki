@@ -2,7 +2,7 @@
 
 * [[Roadmap|Planning: Roadmap]]
 * [[Development|Planning: Development]]
-* [[Features|Planning: Features]]
+* [[Features Brainstorm|Planning: Features]]
 
 #### Resources
 
