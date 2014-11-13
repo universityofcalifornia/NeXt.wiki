@@ -24,6 +24,7 @@ This document is intended to lay out a roadmap of development milestones. If you
   * Number of ideas
   * Number of projects
 * Admin ability to edit any user with the same capabilities as the user themselves has
+* Private message conversations between two or more users (no limit on the number of participants)
 
 ###### Organizations
 
@@ -91,6 +92,5 @@ This document is intended to lay out a roadmap of development milestones. If you
 * Badges/awards
 * Chat rooms
 * Forum
-* Private Messages
 
 **See [[Planning: Features]] for storming these**
