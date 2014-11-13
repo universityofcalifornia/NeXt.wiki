@@ -1,8 +1,8 @@
 #### Planning
 
-* [[Features|Planning: Features]]
-* [[Development|Planning: Development]]
 * [[Roadmap|Planning: Roadmap]]
+* [[Development|Planning: Development]]
+* [[Features|Planning: Features]]
 
 #### Resources
 
