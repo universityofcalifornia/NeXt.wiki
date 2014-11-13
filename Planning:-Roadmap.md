@@ -75,7 +75,7 @@ This document is intended to lay out a roadmap of development milestones. If you
 
 ###### Events (if time allows)
 
-*Scope of work to defined at such time as the others are completed ahead of schedule.*
+*Scope of work to defined at such time as the others are completed ahead of schedule, and time still exists before the due date of the beta. Otherwise, this will be pushed back to a second release.*
 
 #### Timeline
 
