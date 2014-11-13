@@ -1,3 +1,5 @@
+This document is meant for brainstorming potential ideas for the NeXt platform. Any ideas you've got, feel free to add them to the list! If you're looking for a roadmap of features slated to actually be added into the platform currently, see [[Planning: Roadmap]].
+
 ## Proposed Components
 
 * People
