@@ -23,7 +23,6 @@ This document is intended to lay out a roadmap of development milestones. If you
   * Organization
   * Number of ideas
   * Number of projects
-* Search by 
 * Admin ability to edit any user with the same capabilities as the user themselves has
 
 ###### Organizations
@@ -75,6 +74,8 @@ This document is intended to lay out a roadmap of development milestones. If you
   * When a request goes out here, includes their commitment to a deliverable or hours over the next X months (**TO GROUP: ambiguous in definition**)
 
 ###### Events (if time allows)
+
+*Scope of work to defined at such time as the others are completed ahead of schedule.*
 
 #### Timeline
 
