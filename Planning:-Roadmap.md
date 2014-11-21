@@ -45,6 +45,7 @@ This document is intended to lay out a roadmap of development milestones. If you
     * Can be deleted by admins, but not by founder
   * Status - forming, storming, norming, performing - where if started, link to associated project
   * Useful competencies
+  * Categories
 * Search for ideas by:
   * Competency
   * Campus
@@ -64,6 +65,7 @@ This document is intended to lay out a roadmap of development milestones. If you
   * Competencies sought
   * Links to website, GitHub, BitBucket, Gitter, Slack, etc. (**TO GROUP: any missed?**)
   * Badges for Travis CI, Code Climate, Gemnasium, Coveralls, RubyGems, NPM, PyPI, Bower, Scrutinizr, Semaphore, etc. (**TO GROUP: any missed?**)
+  * Categories
 * Project tasks
   * Target date(s) for the task
 * People may request to join the project
