@@ -29,7 +29,7 @@ This document is intended to lay out a roadmap of development milestones. If you
 ###### Organizations
 
 * One of the [parts of the UC](http://www.universityofcalifornia.edu/uc-system/parts-of-uc), including the campuses and those parts not otherwise affiliated with a particular campus:
-  * UCB, UCD, UCI, UCLA, UCM, UCR, UCSD, UCSF, UCSB, UCSC, UCOP, LBL, LNL, LANL, ANR, UCH, (and maybe CDL, UCL, UCDC, UCMC, etc.)
+  * UCB, UCD, UCI, UCLA, UCM, UCR, UCSD, UCSF, UCSB, UCSC, UCOP, LBL, LNL, LANL, ANR, UCH (and maybe CDL, UCL, UCDC, UCMC, etc.)
 * Get a list of people on the system for any organization
 
 ###### Ideas
