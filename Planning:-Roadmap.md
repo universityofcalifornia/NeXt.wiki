@@ -49,6 +49,7 @@ This document is intended to lay out a roadmap of development milestones. If you
 * Search for ideas by:
   * Competency
   * Campus
+  * Mission Category
   * String where weighted search across all fields using Elasticsearch
 * Order ideas by :star: or :+1: 
 
@@ -65,7 +66,7 @@ This document is intended to lay out a roadmap of development milestones. If you
   * Competencies sought
   * Links to website, GitHub, BitBucket, Gitter, Slack, etc. (**TO GROUP: any missed?**)
   * Badges for Travis CI, Code Climate, Gemnasium, Coveralls, RubyGems, NPM, PyPI, Bower, Scrutinizr, Semaphore, etc. (**TO GROUP: any missed?**)
-  * Categories
+  * Categories of Mission
 * Project tasks
   * Target date(s) for the task
 * People may request to join the project
