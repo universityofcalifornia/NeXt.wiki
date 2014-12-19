@@ -52,10 +52,13 @@ Two proposed theme motifs in the above:
 1. A mythological / fantasy sort of theme with "quests" and "heroes". Under this vein, we could use terminology like "realms" to describe the categories of projects/ideas, a "journey" to describe a collaborative project as a whole, and the badges could be translated into fantasy accolades, honors, knighthood, etc.
 2. A military / science fiction sort of theme with "missions" and "launch" a UC NeXt Space ship. Under this vein, we could use terminology like "sectors" to describe the categories of projects/ideas, an "expedition" to describe the collaborative project as a whole, and the badges could be translated into ribbons, medals, decorations, etc.
 
-
 Architecture will not regard the theme, but rather the theme will be considered part of the "style" of the site. This allows us to potentially change it down the road.
 
 Charles: I would avoid military theming.  I would prefer #1 without getting too heavy into the fantasy world.  I like the "quests", "bounties" and "heroes" thematic elements.  Perhaps there could be a thematic spin around the enlightenment (aka, Fiat Lux) where the central tension of the theme would be in parallel to the mission of the university (research, teaching, service).  ???
+
+Emily & Rose: Support mythological / fantasy. 
+
+**Group consensus around MYTHOLOGICAL/FANTASY**
 
 ## Things You Like
 
