@@ -58,6 +58,13 @@ Charles: I would avoid military theming.  I would prefer #1 without getting too 
 
 Emily & Rose: Support mythological / fantasy. 
 
+Mini-Quests...
+Collaborative Quests
+Journey Quests 
+Pinnacle Quests
+Heroic Quests
+
+
 **Group consensus around MYTHOLOGICAL/FANTASY**
 
 ## Things You Like
