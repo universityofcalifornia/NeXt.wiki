@@ -4,6 +4,8 @@ This document is intended to lay out some general principles around development.
 
 Primarily, development should follow the **[GitHub Flow model](https://guides.github.com/introduction/flow)**. This model is based on two GitHub-facilitated actions: [forking a repository](https://help.github.com/articles/fork-a-repo) and [using pull requests](https://help.github.com/articles/using-pull-requests/).
 
+If you'd like to get involved, the easiest way is to find an issue in the [issue tracker](https://github.com/universityofcalifornia/NeXt/issues) that you'd like to tackle and comment on it that you'd like to do it, along with any clarification or whatnot that you need to get started. Once you've got something worked up, submit a pull request for review. If you've got an idea that's not reflected in the issue tracker, you can create a new issue and propose it to the group.
+
 ## Versioning
 
 Leverage Semantic Versioning 2.0 relatively closely:
