@@ -1,111 +1,97 @@
-This document is intended to lay out a roadmap of development milestones. If you're looking for general development principles, please see [[Planning: Development]], and if you're looking for a storming document of possible features and ideas to incorporate into this roadmap, please see [[Planning: Features]].
+## Software
 
-## 1.0
+### Version 1.0 Beta
 
-#### Components
+##### Search
 
-###### People
+* Should return results not just ordered based on best match, but also on popularity and new-ness
 
-* Login with Shibboleth or GitHub or LinkedIn via OAuth2
-  * Bridging Shibboleth to OAuth 2 via [ebollens/shib-oauth2-bridge](https://github.com/ebollens/shib-oauth2-bridge)
-  * Prepopulate fields as possible
-* Association with ideas, idea votes, projects, project tasks and organizations
-* Profiles for each person including (and editing ability for the person themselves):
-  * Name, email, phone, title, department and bio (with Markdown support)
-  * GitHub, LinkedIn and Twitter accounts
-  * Competencies list, where new competencies can be added into the system by any user, but when selecting skills, prompted to pick from a list of ones that have already been defined
-* Search by:
-  * Organization
-  * Competencies
-  * String where weighted search across all fields using Elasticsearch
-* Sort by:
-  * Name
-  * Organization
-  * Number of ideas
-  * Number of projects
-* Admin ability to edit any user with the same capabilities as the user themselves has
-* Private message conversations between two or more users (no limit on the number of participants)
+##### Dashboard
 
-###### Organizations
+* Should present ideas and projects that relate to competencies a user has listed ("suggestions")
 
-* One of the [parts of the UC](http://www.universityofcalifornia.edu/uc-system/parts-of-uc), including the campuses and those parts not otherwise affiliated with a particular campus:
-  * UCB, UCD, UCI, UCLA, UCM, UCR, UCSD, UCSF, UCSB, UCSC, UCOP, LBL, LNL, LANL, ANR, UCH (and maybe CDL, UCL, UCDC, UCMC, etc.)
-* Get a list of people on the system for any organization
+##### Idea and Project Management
 
-###### Ideas
+* Should be possible to assign founders for an idea
+* Should be possible to assign founders and admins to a project
+* Should be able to change the start date for ideas and projects
 
-* Create an idea
-* Ideas include:
-  * Founder :bowtie: 
-  * Description (with Markdown support)
-  * Two levels of supporters:
-    * :star: would participate if it became a project
-    * :+1: is in favor of someone doing this
-  * Comments with support for replies (cyclical association)
-    * Can be deleted by admins, but not by founder
-  * Status - forming, storming, norming, performing - where if started, link to associated project
-  * Useful competencies
-  * Categories
-* Search for ideas by:
-  * Competency
-  * Campus
-  * Mission Category
-  * String where weighted search across all fields using Elasticsearch
-* Order ideas by :star: or :+1: 
+##### Project Quests
 
-###### Projects
+* Project founders and admins should be able to create a project quest
+* A project quest should have a description, an estimate of resources needed and a description on how to contribute
+* Users should be able to volunteer for a project quest
 
-* Project details
-  * Founder(s) :bowtie: (vanity title - otherwise no different than coordinator)
-  * Coordinators(s) :shipit:  
-  * Contributor(s) :star:
-    * One-liner they control about their role on the project
-  * Supporter(s) :+1: 
-  * Incepting idea(s)
-  * Description (with Markdown support)
-  * Competencies sought
-  * Links to website, GitHub, BitBucket, Gitter, Slack, etc. (**TO GROUP: any missed?**)
-  * Badges for Travis CI, Code Climate, Gemnasium, Coveralls, RubyGems, NPM, PyPI, Bower, Scrutinizr, Semaphore, etc. (**TO GROUP: any missed?**)
-  * Categories of Mission
-* Project tasks
-  * Target date(s) for the task
-* People may request to join the project
-  * They state how they want to be involved
-  * Request goes to coordinator(s) to be approved
-  * Coordinator(s) may directly add users to the project as well
-* People may request to participate on a project task
-  * By definition, this will involve them first joining the project per the previous bullet
-  * When a request goes out here, includes their commitment to a deliverable or hours over the next X months (**TO GROUP: ambiguous in definition**)
+##### Ideas
 
-###### Events (if time allows)
+* Should be possible to change your "I Like" and "Would Support" preferences
+* When "Would Support" is picked, should be possible to say "With Funding" or "With Time", and an amount
+* Should be possible to comment on an idea (a discussion thread that appears at the bottom of an idea profile)
 
-*Scope of work to defined at such time as the others are completed ahead of schedule, and time still exists before the due date of the beta. Otherwise, this will be pushed back to a second release.*
+##### Projects
 
-#### Infrastructure
+* Should be possible for a person to request to join a project (including a statement about why they'd like to join, how they'd like to contribute and how much they can contribute)
+* Project admins should be able to manage join requests and add people to a project from them
 
-* Chef manifests for automated deployment
-* Production environment on AWS at launch:
-  * 1 Ruby web server
-  * 1 MySQL DB server
-  * 1 Elasticsearch node
-* Additional test environment running all services on one node
-* Shipping code:
-  * Continuous deployment to test server for fast feedback cycle
-  * Tags for production server set through Chef manifest
+##### People
 
-#### Timeline
+* Improve people interface to be more useful for searching (such as filtering by organization or competency)
 
-* Beta by Feburary ITLC Meeting
+##### Idea -> Project Workflow
 
-## 1.x
+* When an idea is ready to become a project, should be possible to press a button to spawn a project from it
 
-#### Possible Components
+##### Event Calendar
+
+* Should be possible to post an event that you're hosting
+* Should be possible to post co-organizers for the event
+* Should be possible to RSVP for an event (and for event organizers to view the RSVPs)
+* Should be possible to see what events a user RSVP'd for
+
+##### Shibboleth
+
+* Get permissions from IdPs on all campuses to release `eduPersonPrincipalName`, `givenName`, `cn` and `mail`
+* Configure shibboleth2.xml in [chef-NeXt](https://github.com/universityofcalifornia/chef-NeXt) for federated Shibboleth
+
+##### User Interface
+
+* Define and implement a look-and-feel for the site including masthead, content region and footer
+* Define common user interfaces such as typography, buttons, panels, forms and user-friendly selection boxes
+
+### Version 1.1
+
+##### Gamification
+
+* Provide badges from Travis CI, Code Climate, Gemnasium, Coveralls, RubyGems, NPM, PyPI, Bower, Scrutinizr and Semaphore for projects that utilize these services
+* Should be possible for a project coordinator to commend someone on a project
+* Should be possible for an RSVP'd person to commend an event
+* Should be possible to post a recommendation for someone on their profile (approved by that person)
+* People should receive badges when they're commended for projects/events
+
+##### Analytics
+
+* Add a leaderboard for ideas with the most interest over the past X days
+* Add leaderboards for people that have received commendations for projects and/or events
+* Determine strategy and implement analytics to study trends in ideation, idea -> project workflow, etc.
+
+##### Infrastructure
+
+* Split infrastructure into multiple servers as dictated by load:
+  * Ruby app server
+  * MySQL database server
+  * Elasticsearch node(s)
+
+##### Quality Assurance
+
+* Improve test coverage
+* Improve code quality metrics
+
+### Beyond Version 1.1
+
+These tasks are still amorphous and not fully defined yet:
 
 * News
 * Forums
 * Community Timeline
-* Badges/awards
-* Chat rooms
-* Forum
-
-**See [[Planning: Features]] for storming these**
+* Chat Rooms (or integration with something like Slack?)
+* Private Messaging
