@@ -39,7 +39,7 @@ Past brainstorming can be found in the [previous version of this document](https
 
 ##### People
 
-* Improve people interface to be more useful for searching (such as filtering by organization or competency)
+* Improve people interface to be more useful for browsing (such as filtering by organization or competency)
 
 ##### Idea -> Project Workflow
 
