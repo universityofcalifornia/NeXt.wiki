@@ -1,3 +1,7 @@
+This document is intended to lay out a roadmap of planned development work. We're always looking for people interested in jumping on board, so if you are, check out our **[[development methodology|Planning: Development]]** and then jump on in!
+
+Past brainstorming can be found in the [previous version of this document](https://github.com/universityofcalifornia/NeXt/wiki/Planning:-Roadmap/1848e9e1de735d92fa32e75a5c4e8d6933022827) and in our old [[feature brainstorm|Planning: Features]].
+
 ## Software
 
 ### Version 1.0 Beta
