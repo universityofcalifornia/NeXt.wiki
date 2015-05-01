@@ -1,1 +1,1 @@
-[[Development: Shib-OAuth Bridge Article]]
+[[Development: Shib-OAuth Bridge Configuration Example]]
