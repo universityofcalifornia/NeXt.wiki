@@ -4,6 +4,6 @@ A preview of the platform (ignore the SSL warning, and with login currently stub
 
 You can also check out some **[[links and resources|Research: Links]]** that have helped drive the initiative forward, and review some of the **[[original brainstorming|Planning: Features]]** that we did up-front before starting development.
 
-~~~~~
+--
 
 * [[Development]]
